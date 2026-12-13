@@ -27,11 +27,11 @@
       "failures_at_last_alert": null
     },
     "John Lewis": {
-      "consecutive_failures": 745,
+      "consecutive_failures": 746,
       "failures_at_last_alert": 677
     },
     "Meaco": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 0,
       "failures_at_last_alert": null
     },
     "Screwfix": {
